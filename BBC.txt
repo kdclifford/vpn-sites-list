@@ -1,0 +1,16 @@
+bbc.co.uk
+www.bbc.co.uk
+iplayer-web.files.bbci.co.uk
+ibl.api.bbc.co.uk
+ibl.api.bbci.co.uk
+graph.ibl.api.bbc.co.uk
+user.ibl.api.bbc.co.uk
+vod-dash-uk-live.akamaized.net
+vod-hls-uk-live.akamaized.net
+vod-thumb-uk-live.akamaized.net
+vod-dash-uk.live.cf.md.bbci.co.uk
+vod-hls-uk.live.cf.md.bbci.co.uk
+vs-dash-uk-live.akamaized.net
+vs-hls-uk-live.akamaized.net
+vs-cmaf-pushb-uk.live.cf.md.bbci.co.uk
+vs-hls-push-uk.live.cf.md.bbci.co.uk

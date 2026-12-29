@@ -1,0 +1,39 @@
+
+name: Combine Pi-hole blocklists
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '*.txt'
+      - '.github/workflows/combine-lists.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  combine:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Combine all TXT lists
+        run: |
+          find . -maxdepth 1 -name '*.txt' \
+            ! -name 'combined.txt' -print0 \
+            | xargs -0 cat \
+            | sed '/^[[:space:]]*#/d; /^[[:space:]]*$/d' \
+            | sort -u > combined.txt
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: blocklists
+          name: Combined Pi-hole Blocklist
+          files: combined.txt
+          overwrite_files: true
+          make_latest: true

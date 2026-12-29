@@ -1,0 +1,6 @@
+opv.itv.com
+discovery.hubsvc.itv.com
+app.10ft.itv.com
+content-inventory.prd.oasvc.itv.com
+secure.pes.itv.com
+europe-west1-itv-ds-prd.cloudfunctions.net
